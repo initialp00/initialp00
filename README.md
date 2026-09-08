@@ -3,7 +3,7 @@
 ## Full Stack Developer | Cloud Architect | Linux Power User
 
 I'm a passionate developer focused on building scalable systems, real-time applications, and cloud-first architectures.
-Whether it's a public-facing website, a real-time dashboard, or a private server — I love engineering systems that work beautifully at scale.
+Whether it's a public-facing website, a real-time dashboard, or a private server, I love engineering systems that work beautifully at scale.
 
 - 🌍 I'm from Dubai, UAE
 - 📫 Reach me at <a href="nis2910p2000@gmail.com"> Email </a>
